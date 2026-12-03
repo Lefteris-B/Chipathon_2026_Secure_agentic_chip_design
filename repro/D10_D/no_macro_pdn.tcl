@@ -217,6 +217,12 @@ if { $::env(PDN_CORE_RING) == 1 } {
 #
 # This requires the connectors to be wide enough to reach the first core strap
 # PAIR (VDD x=23.04um, VSS x=26.34um) -- hence WIDTH=30um in build_conn.py.
+#
+# EV2 (north-edge pins, connectors/EV2/ from build_conn_def.py): the Metal4
+# straps are vertical, parallel to the pin strips, so each cell carries ONE
+# Metal3 plate spanning all six strips and reaching 13um below the core top.
+# The plate is crossed by a strap of its own net (VSS x=26.34, VDD x=176.64).
+# The opposite-net strap that also crosses it gets no via (connect is net-aware).
 foreach {gname cellname first} [list \
         macro_vdd vdd_conn POWER \
         macro_vss vss_conn GROUND] {

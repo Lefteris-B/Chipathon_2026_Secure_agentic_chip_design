@@ -267,8 +267,8 @@ SCLK must be driven at no more than `clk/8`.
 | Clock target | 13 ns (core spec targets 10 ns) |
 | PDK / cells | gf180mcuD / `gf180mcu_fd_sc_mcu7t5v0` |
 | Core std-cell instances | **249** (0 inferred latches) |
-| `D10_D` macro instances | 8,580 including fill / decap / tap |
-| Die area | 605 × 605 µm = 0.366 mm² (fixed by the padframe slot) |
+| `D10_D` macro instances | 13,087 including fill / decap / tap |
+| Die area | 1005 × 605 µm = 0.608 mm² (organizer EV2 block, fixed by the padframe slot) |
 
 ```mermaid
 flowchart LR
@@ -349,7 +349,7 @@ slow-corner gap). Two caveats worth stating plainly:
 - **PDN:** [`repro/README.md#pdn`](repro/README.md#pdn) explains how the padframe's
   Metal2 VSS/VDD reaches the Metal4/5 core grid through the
   [`connectors/`](connectors/README.md) bridge cells, and how to check it
-  (`PSM-0040` both nets, 0 power-grid violations, IR drop 0.40 mV worst).
+  (`PSM-0040` both nets, 0 power-grid violations, IR drop 0.45 mV worst).
 - **Silicon test plan:** [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md) covers bench setup,
   power-up/DC, reset, identity, functional and framing tests, frequency/ratio/VDD/temperature
   sweeps, soak, and the results table that gets filled in when packaged parts arrive.
