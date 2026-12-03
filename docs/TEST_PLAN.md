@@ -27,19 +27,20 @@ drives them as an SPI bus:
 
 | Pad slot | Template name | Pad cell | Role | Dir |
 |---|---|---|---|---|
-| W17 | `VSS` | `dvss` | core ground | — |
-| W18 | `VDD` | `dvdd` | core supply, 5.0 V nominal | — |
-| W19 | `clk` | `in_s` (Schmitt) | system clock (the only clock domain) | in |
-| W20 | `rst_n` | `in_c` | async reset, active low | in |
-| W21 | `din` | `in_c` | MOSI | in |
-| W22 | `load_en` | `in_c` | SCLK (sampled, **not** a clock) | in |
-| N01 | `shift_out_en` | `in_c` | CS_n, active low | in |
-| N02 | `dout` | `bi_t`, output-only | MISO | out |
-| N03 | `done` | `bi_t`, output-only | transaction complete (level) | out |
+| N07 | `VSS` | `dvss` | core ground | — |
+| N08 | `VDD` | `dvdd` | core supply, 5.0 V nominal | — |
+| N09 | `clk` | `in_s` (Schmitt) | system clock (the only clock domain) | in |
+| N10 | `rst_n` | `in_c` | async reset, active low | in |
+| N11 | `din` | `in_c` | MOSI | in |
+| N12 | `load_en` | `in_c` | SCLK (sampled, **not** a clock) | in |
+| N13 | `shift_out_en` | `in_c` | CS_n, active low | in |
+| N14 | `dout` | `bi_t`, output-only | MISO | out |
+| N15 | `done` | `bi_t`, output-only | transaction complete (level) | out |
 
-Slots are the template's base orientation. The organizers' 2026-11-06 floorplan places
-D10 on Chip 8 mirrored in X and Y, which would put these pads on the east and south
-sides of the die. Confirm the final pad locations before designing the board.
+Slots are the EV2 block template's base orientation (1005 × 605 µm, all pads on the
+north edge). The organizers' 2026-11-30 floorplan places D10 as EV2 on Chip 8 mirrored
+in Y, which would put these pads on the south side of the die. Confirm the final pad
+locations before designing the board.
 
 ### 0.2 Board requirements
 
