@@ -12,7 +12,10 @@
     ],
     "EXTRACT_FLATGLOB": [],
     "EXTRACT_ABSTRACT": [],
-    "LVS_FLATTEN": [],
+    "LVS_FLATTEN": [
+        "*vdd_conn",
+        "*vss_conn"
+    ],
     "LVS_NOFLATTEN": [],
     "LVS_IGNORE": []
 }
