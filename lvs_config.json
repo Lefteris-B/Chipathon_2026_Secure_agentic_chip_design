@@ -8,6 +8,7 @@
     "LAYOUT_FILE": "$UPRJ_ROOT/gds/$TOP_LAYOUT.gds",
     "LVS_SPICE_FILES": [],
     "LVS_VERILOG_FILES": [
+        "$UPRJ_ROOT/verilog/gl/power.v",
         "$UPRJ_ROOT/verilog/gl/D10_D.pnl.v"
     ],
     "EXTRACT_FLATGLOB": [],
